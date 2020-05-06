@@ -1,4 +1,5 @@
 1. [Project Planning](Project-Planning)
+1. [Project Design](Project-Design)
 1. [Project Report](https://www.overleaf.com/8143344634bbqgwvmqtxzq)
 
 
