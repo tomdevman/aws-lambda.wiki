@@ -8,6 +8,7 @@ See [aws-sam](https://github.com/cldme/aws-lambda/tree/aws-sam) for a possible i
 2. Support for local testing and debugging
 3. Since AWS CloudFormation templates are used, we can also use it to deploy other resources like DynamoDB tables.
 4. External dependencies are managed automatically
+5. Support for editors (VS Code and IntelliJ)
 
 **Cons**
 1. Somewhat inflexible compared to alternatives: nested stacks do not work properly, no way to provide exclusions, e.g.
@@ -24,6 +25,7 @@ AWS CDK is built on top of AWS CloudFormation and provides an imperative API for
 **Cons**
 1. Local testing and debugging requires some workaround via SAM cli.
 2. External dependencies need to be packaged manually (!!).
+3. Lacks most editor functionality that SAM offers (and only supported in VS Code for now)
 
 ## Serverless
 Serverless is a framework for declaratively building applications on top of AWS Lambda (and many other FaaS providers).
@@ -39,3 +41,4 @@ See [serverless](https://github.com/cldme/aws-lambda/tree/serverless) for a poss
 **Cons**
 1. Not officially supported by AWS
 2. No way to link services (unless we use Serverless Components, at the cost of offline mode).
+3. No editor integration
