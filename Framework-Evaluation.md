@@ -37,4 +37,4 @@ See [serverless](https://github.com/cldme/aws-lambda/tree/serverless) for a poss
 
 **Cons**
 1. Not officially supported by AWS
-2. No way to link services (unless we use Serverless Components, at the cost of no offline mode).
+2. No way to link services (unless we use Serverless Components, at the cost of offline mode).
