@@ -33,8 +33,9 @@ See [serverless](https://github.com/cldme/aws-lambda/tree/serverless) for a poss
 **Pros**
 1. Configuration is rather straightforward compared to SAM using `serverless.yml`
 2. Support for local testing and debugging via offline mode (and can even simulate DynamoDB or AWS SNS/SQS)
-3. External dependencies are managed automatically (with support for tools like `pipenv` or `poetry`)
-
+3. External dependencies are managed automatically (with support for tools like `pipenv` or `poetry`) and may optionally use AWS Layers.
+4. Easily (un)group functions into a single/multiple lambdas
+ 
 **Cons**
 1. Not officially supported by AWS
 2. No way to link services (unless we use Serverless Components, at the cost of offline mode).
